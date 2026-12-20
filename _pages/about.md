@@ -109,6 +109,12 @@ papers:
     authors: "Zihan You, Zehua Fan, Wenqi Lyu, Aoqi Wang, Ni Wang, Yifei Yang, Linge Zhao, Huan Li, Sining Ang, Yuguang Yang, Jueyu Chen, Xiangyu Li, Qianshan Wei, Jieyuan Pei, Yuxin Wang, Zhiwen Chen, Jiaqi Li, Wenxuan Song, Yanyuan Qiao, Benjin Zhu, Haoang Li, Yan Wang"
     paper: "https://arxiv.org/abs/2610.16634"
 
+  - id: "c-bench"
+    venue: "AAAI 2027"
+    title: "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing"
+    authors: "Chunzheng Zhu, Lei Tian, Yijun Wang, Lei Zhao, Qianshan Wei, Jiawei Hu, Jianxin Lin"
+    paper: "https://arxiv.org/pdf/2612.25888"
+
   - id: "efficient-agents"
     venue: "ACM CSUR 2026"
     title: "Toward Efficient Agents: Memory, Tool Learning, and Planning"
@@ -274,7 +280,7 @@ papers:
     </li>
     <li>
       <time datetime="2026-12-01">Dec 1, 2026</time><span class="event" aria-hidden="true">🏆</span>
-      <p>My first-author paper <a href="#opcr">Learning to Resist Poisoned Memories</a> was accepted at <strong>AAAI 2027</strong>!</p>
+      <p><strong>Two of our papers were accepted at AAAI 2027!</strong> I’m the first author of <a href="#opcr">Learning to Resist Poisoned Memories</a> and a co-author of <a href="#c-bench">C-Bench</a>.</p>
     </li>
     <li>
       <time datetime="2026-11-22">Nov 22, 2026</time><span class="event" aria-hidden="true">🎉</span>
