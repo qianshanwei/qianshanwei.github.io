@@ -242,7 +242,8 @@ papers:
   <div class="bio">
     <h1 id="name">Hi, I’m <span>Qianshan Wei</span>!</h1>
     <p>I’m a Ph.D. student at the <strong>Institute of Automation, Chinese Academy of Sciences (CASIA)</strong>, advised by Prof. <a href="https://people.ucas.ac.cn/~tantieniu">Tieniu Tan</a>. I earned my B.Eng. in Computer Science and Engineering at <strong>Southeast University</strong>.</p>
-    <p>I work on <strong>multimodal LLMs</strong>, <strong>agentic AI</strong>, and <strong>trustworthy AI</strong>. I started by studying how models forget. Now I’m also exploring how agents decide what to remember and where to look next in an image or video.</p>
+    <p>I work on <strong>multimodal LLMs</strong>, <strong>agentic AI</strong>, and <strong>trustworthy AI</strong>. I have extensive hands-on experience building training datasets and post-training multimodal models. I also collaborate with researchers at several frontier AI labs.</p>
+    <p>Outside the lab, I enjoy Chinese metaphysics, especially <span style="white-space:nowrap">BaZi (<span lang="zh-Hans">八字</span>)</span> and <span style="white-space:nowrap">Zi Wei Dou Shu (<span lang="zh-Hans">紫微斗数</span>)</span>. I’m fascinated by causality, too. My least rigorous example? <span lang="zh-Hans" style="white-space:nowrap">抖音是因，红果是果。</span> Douyin is the cause (<i>yīn</i>), Hongguo the effect (<i>guǒ</i>).</p>
     <p class="invite">I’m always happy to discuss research and new collaborations!</p>
     <div class="contact" role="group" aria-label="Contact">
       <a href="mailto:{{ site.author.email }}" title="Get in touch"><svg><use href="#mail"/></svg><span class="email">{{ site.author.email }}</span><span class="mobile-contact">Get in touch</span></a>
@@ -250,7 +251,7 @@ papers:
     </div>
     <p id="-professional-service" style="margin-top:16px; color:var(--muted); font-size:.88em"><strong>Reviewing</strong> &nbsp;{{ page.reviewing | escape }}</p>
   </div>
-  <img class="mascot" src="/assets/taoist.jpg" width="1402" height="1122" fetchpriority="high" alt="A little Taoist in blue robes reads on a cloud beside a flying crane.">
+  <img class="mascot" src="/assets/taoist.jpg?v=cloud" width="1402" height="1122" fetchpriority="high" alt="A little Taoist in white and jade robes reads on a cloud, with a gold-trimmed blue ribbon and a crane overhead.">
 </section>
 
 <section class="news section" id="-news" aria-labelledby="news-title">
