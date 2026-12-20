@@ -15,7 +15,7 @@ layout: null
   <meta property="og:image" content="https://qianshanwei.github.io/assets/taoist.jpg">
   <meta property="og:type" content="profile">
   <link rel="icon" href="/assets/taoist-avatar.png">
-  <link rel="stylesheet" href="/assets/profile.css?v=sky">
+  <link rel="stylesheet" href="/assets/profile.css?v=reviews">
   <script>
     try { if (localStorage.getItem("qw-theme") === "night") document.documentElement.dataset.theme = "night" } catch {}
   </script>
@@ -76,10 +76,22 @@ layout: null
 
           <article class="{{ kind }}" id="{{ item.id }}" data-kind="{% if item.is_preprint %}preprint{% else %}reviewed{% endif %}{% if item.lead %} lead{% endif %}{% if item.last_author %} last{% endif %}">
             {% if item.figure %}
-            <a class="figure" href="/{{ item.figure }}" aria-label="Enlarge figure for {{ item.title | escape }}">
-              <img src="/{{ item.figure }}" loading="lazy" decoding="async" alt="{{ item.alt | escape }}">
-              <svg><use href="#expand"/></svg>
-            </a>
+            <div class="illustration">
+              <a class="figure" href="/{{ item.figure }}" aria-label="Enlarge figure for {{ item.title | escape }}">
+                <img src="/{{ item.figure }}" loading="lazy" decoding="async" alt="{{ item.alt | escape }}">
+                <svg><use href="#expand"/></svg>
+              </a>
+              {% if item.review_scores %}
+              <div class="review-scores">
+                <h4>Review scores</h4>
+                <dl>
+                  {% for review in item.review_scores %}
+                  <div><dt>{{ review.venue | escape }}</dt><dd>{{ review.scores | escape }}</dd></div>
+                  {% endfor %}
+                </dl>
+              </div>
+              {% endif %}
+            </div>
             {% endif %}
             <div class="meta">
               <span class="venue">{{ item.venue }}</span>
@@ -93,6 +105,7 @@ layout: null
               <h3>{% if item.paper %}<a href="{{ item.paper }}">{% endif %}{{ item.title | escape }}{% if item.paper %}</a>{% endif %}</h3>
               <p class="authors">{{ item.authors | escape | replace: 'Qianshan Wei', '<strong>Qianshan Wei</strong>' }}</p>
               {% if item.blurb %}<p class="blurb">{{ item.blurb }}</p>{% endif %}
+              {% if item.note %}<p class="blurb">{{ item.note | escape }}</p>{% endif %}
               <div class="resources">
                 {% if item.paper %}<a href="{{ item.paper }}">Paper <svg><use href="#out"/></svg></a>{% endif %}
                 {% if item.project %}<a href="{{ item.project }}">Project <svg><use href="#out"/></svg></a>{% endif %}
