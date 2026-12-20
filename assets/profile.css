@@ -106,7 +106,7 @@ time,.background div > span { color:var(--muted); font:630 14px/1.7 var(--round)
 .archive .timeline { margin-top:15px; }
 .news { padding-bottom:27px; }
 
-/* Six illustrated highlights followed by the bibliography */
+/* Illustrated highlights followed by the bibliography */
 .heading { gap:16px; justify-content:space-between; margin-bottom:22px; }
 .heading svg { width:1em; margin-left:4px; }
 #filters { flex-wrap:wrap; gap:7px; margin:0 0 26px; font:620 14px var(--round); }
@@ -118,6 +118,11 @@ time,.background div > span { color:var(--muted); font:630 14px/1.7 var(--round)
 article { min-width:0; }
 article:target { outline:2px solid var(--sun); outline-offset:9px; border-radius:5px; }
 .featured { padding-bottom:34px; display:flex; flex-direction:column; }
+.illustration { display:contents; }
+.review-scores { order:1; margin-top:14px; color:var(--muted); font-size:13px; }
+.review-scores h4 { margin:0 0 6px; color:var(--ink); font:650 14px var(--round); }
+.review-scores dl { display:flex; gap:6px 12px; flex-wrap:wrap; justify-content:space-between; margin:0; }
+.review-scores dd { margin:0; color:var(--text); font-variant-numeric:tabular-nums; letter-spacing:.08em; }
 .figure { position:relative; display:block; width:100%; padding:13px; border-radius:16px; aspect-ratio:2.23; background:white; border:1px solid var(--line); }
 .figure img { position:absolute; width:calc(100% - 26px); height:calc(100% - 26px); object-fit:contain; }
 .figure svg { position:absolute; right:6px; bottom:6px; background:#fffffff0; width:27px; height:27px; border-radius:5px; padding:5px; color:#175ccb; opacity:0; }
@@ -161,12 +166,13 @@ dialog button { height:34px; width:34px; }
 dialog a { color:#1e63cf; white-space:nowrap; }
 
 @media (min-width:761px) {
-  /* Avoid an empty column when a filter selects just one illustrated paper. */
-  .papers:not(:has(.featured:not([hidden]) ~ .featured:not([hidden]))) .featured {
-    grid-column:1/-1; display:grid; grid-template-columns:39% 1fr; gap:8px 24px;
+  /* Let an unpaired highlight fill the last row, including after filtering. */
+  .featured:nth-child(odd of .featured:not([hidden])):not(:has(~ .featured:not([hidden]))) {
+    grid-column:1/-1; display:grid; grid-template-columns:42% minmax(0,1fr); gap:8px 28px;
+    align-content:center;
   }
-  .papers:not(:has(.featured:not([hidden]) ~ .featured:not([hidden]))) .featured .figure { grid-row:span 2; align-self:center; }
-  .papers:not(:has(.featured:not([hidden]) ~ .featured:not([hidden]))) .featured .meta { margin:0; }
+  .featured:nth-child(odd of .featured:not([hidden])):not(:has(~ .featured:not([hidden]))) .illustration { display:block; grid-row:span 2; align-self:center; }
+  .featured:nth-child(odd of .featured:not([hidden])):not(:has(~ .featured:not([hidden]))) .meta { margin:0; }
 }
 @media (max-width:960px) {
   .hero { gap:4px; padding:36px 0; }
