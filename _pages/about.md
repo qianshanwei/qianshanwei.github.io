@@ -244,10 +244,11 @@ papers:
     <p>I’m a Ph.D. student at the <strong>Institute of Automation, Chinese Academy of Sciences (CASIA)</strong>, advised by Prof. <a href="https://people.ucas.ac.cn/~tantieniu">Tieniu Tan</a>. I earned my B.Eng. in Computer Science and Engineering at <strong>Southeast University</strong>.</p>
     <p>I work on <strong>multimodal LLMs</strong>, <strong>agentic AI</strong>, and <strong>trustworthy AI</strong>. I started by studying how models forget. Now I’m also exploring how agents decide what to remember and where to look next in an image or video.</p>
     <p class="invite">I’m always happy to discuss research and new collaborations!</p>
-    <div class="contact">
+    <div class="contact" role="group" aria-label="Contact">
       <a href="mailto:{{ site.author.email }}" title="Get in touch"><svg><use href="#mail"/></svg><span class="email">{{ site.author.email }}</span><span class="mobile-contact">Get in touch</span></a>
       <a href="{{ site.author.googlescholar }}"><svg><use href="#cap"/></svg>Google Scholar</a>
     </div>
+    <p id="-professional-service" style="margin-top:16px; color:var(--muted); font-size:.88em"><strong>Reviewing</strong> &nbsp;{{ page.reviewing | escape }}</p>
   </div>
   <img class="mascot" src="/assets/taoist.jpg" width="1402" height="1122" fetchpriority="high" alt="A little Taoist in blue robes reads on a cloud beside a flying crane.">
 </section>
