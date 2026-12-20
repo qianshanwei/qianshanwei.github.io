@@ -12,10 +12,10 @@ layout: null
   <link rel="canonical" href="https://qianshanwei.github.io/">
   <meta property="og:title" content="{{ site.author.name }} · Research">
   <meta property="og:description" content="{{ page.description | escape }}">
-  <meta property="og:image" content="https://qianshanwei.github.io/assets/mountains.webp">
+  <meta property="og:image" content="https://qianshanwei.github.io/assets/taoist.jpg">
   <meta property="og:type" content="profile">
-  <link rel="icon" href="/{{ site.author.avatar }}">
-  <link rel="stylesheet" href="/assets/profile.css">
+  <link rel="icon" href="/assets/taoist-avatar.png">
+  <link rel="stylesheet" href="/assets/profile.css?v=sky">
   <script>
     try { if (localStorage.getItem("qw-theme") === "night") document.documentElement.dataset.theme = "night" } catch {}
   </script>
@@ -25,7 +25,6 @@ layout: null
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v6q7 5 14 0v-6m3-1v7"/></symbol>
-    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6C5.5.6.3 5.8.3 12.3c0 5.1 3.3 9.5 8 11 .6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.1 11.1 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.5.4.8 1.1.8 2.2v3.1c0 .4.2.7.8.6a11.7 11.7 0 0 0-3.8-22.7Z"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.2A9 9 0 0 1 9.8 3a9 9 0 1 0 11 11.2Z"/></symbol>
@@ -37,8 +36,8 @@ layout: null
   <header>
     <nav aria-label="Main" class="wrap">
       <a class="brand" href="#about-me" aria-label="Qianshan Wei, back to top">
-        <img src="/{{ site.author.avatar }}" alt="" width="40" height="40">
-        <span>Q. Wei</span>
+        <img src="/assets/taoist-avatar.png" alt="" width="40" height="40">
+        <span>Qianshan Wei</span>
       </a>
       <a href="#-news">News</a>
       <a href="#-publications">Publications</a>
@@ -53,6 +52,7 @@ layout: null
     <section class="section" id="-publications" aria-labelledby="pub-title">
       {% assign preprints = page.papers | where: 'is_preprint', true | size %}
       {% assign first_count = page.papers | where: 'lead', true | size %}
+      {% assign last_count = page.papers | where: 'last_author', true | size %}
       {% assign total = page.papers | size %}
       <div class="heading">
         <h2 id="pub-title">Publications</h2>
@@ -61,20 +61,20 @@ layout: null
       <div id="filters" role="group" aria-label="Filter papers" hidden>
         <button data-filter="all" aria-pressed="true">All <span>{{ total }}</span></button>
         <button data-filter="lead" aria-pressed="false">First &amp; co-first <span>{{ first_count }}</span></button>
+        <button data-filter="last" aria-pressed="false">Last author <span>{{ last_count }}</span></button>
         <button data-filter="reviewed" aria-pressed="false">Peer-reviewed <span>{{ total | minus: preprints }}</span></button>
         <button data-filter="preprint" aria-pressed="false">Preprints <span>{{ preprints }}</span></button>
       </div>
       <div class="sr-only" role="status" id="result"></div>
       <div class="papers" id="-recent-work">
         {% for item in page.papers %}
-          {% assign names = item.authors | split: ', ' %}
           {% if item.figure %}
             {% assign kind = 'featured' %}
           {% else %}
             {% assign kind = 'row' %}
           {% endif %}
 
-          <article class="{{ kind }}" id="{{ item.id }}" data-kind="{% if item.is_preprint %}preprint{% else %}reviewed{% endif %}{% if item.lead %} lead{% endif %}">
+          <article class="{{ kind }}" id="{{ item.id }}" data-kind="{% if item.is_preprint %}preprint{% else %}reviewed{% endif %}{% if item.lead %} lead{% endif %}{% if item.last_author %} last{% endif %}">
             {% if item.figure %}
             <a class="figure" href="/{{ item.figure }}" aria-label="Enlarge figure for {{ item.title | escape }}">
               <img src="/{{ item.figure }}" loading="lazy" decoding="async" alt="{{ item.alt | escape }}">
@@ -91,26 +91,11 @@ layout: null
             </div>
             <div class="entry">
               <h3>{% if item.paper %}<a href="{{ item.paper }}">{% endif %}{{ item.title | escape }}{% if item.paper %}</a>{% endif %}</h3>
-              {% if item.blurb %}<p>{{ item.blurb }}</p>{% endif %}
-              <details class="authors">
-                <summary>
-                  <span class="short">
-                    {% if names.size > 5 %}
-                      {% assign short_list = names | slice: 0, 3 | join: ', ' %}
-                      {{ short_list | escape | replace: 'Qianshan Wei', '<strong>Qianshan Wei</strong>' }}{% unless short_list contains 'Qianshan Wei' %}, …, <strong>Qianshan Wei</strong>{% endunless %}{% unless names.last == 'Qianshan Wei' %}, et al.{% endunless %}
-                    {% else %}
-                      {{ item.authors | escape | replace: 'Qianshan Wei', '<strong>Qianshan Wei</strong>' }}
-                    {% endif %}
-                  </span>
-                  <span class="all-names">All authors ({{ names.size }})</span>
-                  <svg><use href="#down"/></svg>
-                </summary>
-                <p>{{ item.authors | escape | replace: 'Qianshan Wei', '<strong>Qianshan Wei</strong>' }}</p>
-              </details>
+              <p class="authors">{{ item.authors | escape | replace: 'Qianshan Wei', '<strong>Qianshan Wei</strong>' }}</p>
+              {% if item.blurb %}<p class="blurb">{{ item.blurb }}</p>{% endif %}
               <div class="resources">
                 {% if item.paper %}<a href="{{ item.paper }}">Paper <svg><use href="#out"/></svg></a>{% endif %}
                 {% if item.project %}<a href="{{ item.project }}">Project <svg><use href="#out"/></svg></a>{% endif %}
-                {% if item.code %}<a href="{{ item.code }}">Code <svg><use href="#out"/></svg></a>{% endif %}
                 {% if item.figure %}<a class="zoom" href="/{{ item.figure }}">Figure <svg><use href="#expand"/></svg></a>{% endif %}
                 {% if item.preview %}<a class="zoom" href="/images/paper_previews/{{ item.preview }}.png">Figure <svg><use href="#expand"/></svg></a>{% endif %}
                 {% if item.preprint %}<a href="{{ item.preprint }}">Being-M0.5 <svg><use href="#out"/></svg></a>{% endif %}
@@ -125,8 +110,7 @@ layout: null
       <h2 id="background-title">Background</h2>
       <div><span>2026 – present</span><p><strong>Ph.D. student in Pattern Recognition and Intelligent Systems</strong><br>Institute of Automation, Chinese Academy of Sciences</p></div>
       <div><span>2022 – 2026</span><p><strong>B.Eng. in Computer Science and Engineering</strong><br>Southeast University</p></div>
-      <div id="-professional-service"><span>Reviewing</span><p>CVPR, ICML, NeurIPS</p></div>
-      <div><span>Contact</span><p>I’m always happy to discuss research and new collaborations. <a href="mailto:{{ site.author.email }}">Get in touch <svg><use href="#mail"/></svg></a></p></div>
+      <div id="-professional-service"><span>Reviewing</span><p>{{ page.reviewing | default: 'CVPR, ICML, NeurIPS' | escape }}</p></div>
     </section>
   </main>
   <footer class="wrap">
