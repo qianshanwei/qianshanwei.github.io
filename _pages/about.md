@@ -79,6 +79,23 @@ papers:
     blurb: "How much data does it take to forget a visual concept? We show how to remove a model’s recognition of a concept using a single image and a few fine-tuning steps."
     cited: "Y0pCki6q_DkC"
 
+  - id: "dual-priv"
+    venue: "arXiv 2025"
+    title: "Dual-Priv Pruning: Efficient Differential Private Fine-Tuning in Multimodal Large Language Models"
+    authors: "Qianshan Wei, Jiaqi Li, Zihan You, Yi Zhan, Kecen Li, Jialin Wu, Xinfeng Li, Hengjun Liu, Yi Yu, Bin Cao, Yiwen Xu, Yang Liu, Guilin Qi"
+    role: "First author"
+    paper: "https://arxiv.org/abs/2506.07077"
+    figure: "images/paper_previews/dual_priv.png"
+    alt: "Dual-Priv Pruning removes redundant visual tokens and selects gradient updates during private fine-tuning."
+    blurb: "We prune visual tokens and gradient updates to reduce the memory needed to fine-tune multimodal models with differential privacy."
+    review_scores:
+      - {venue: "NeurIPS 2025", scores: "5/4/4/4"}
+      - {venue: "ICLR 2026", scores: "8/6/6/4"}
+      - {venue: "ICML 2026", scores: "5/4/4/4"}
+    note: "The paper hasn’t been accepted yet. We’re still looking for the right venue, and the preprint is available on arXiv."
+    lead: true
+    is_preprint: true
+
   - id: "onestreamer"
     venue: "ICLR 2027"
     title: "OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction"
@@ -226,16 +243,6 @@ papers:
     title: "The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy"
     authors: "Chunzheng Zhu, Lei Tian, Bohan Tan, Ziqi Zhou, Yuxuan Sun, Yijun Wang, Chengchao Lv, Yilin Wen, Yijun He, Jinghao Lin, Yihang Chen, Chee Wei Tan, Qianshan Wei, Lei Zhao, Bin Pu, Kenli Li, Yuan Xue, Jianxin Lin"
     paper: "https://arxiv.org/abs/2607.11175"
-    is_preprint: true
-
-  - id: "dual-priv"
-    venue: "arXiv 2025"
-    title: "Dual-Priv Pruning: Efficient Differential Private Fine-Tuning in Multimodal Large Language Models"
-    authors: "Qianshan Wei, Jiaqi Li, Zihan You, Yi Zhan, Kecen Li, Jialin Wu, Xinfeng Li, Hengjun Liu, Yi Yu, Bin Cao, Yiwen Xu, Yang Liu, Guilin Qi"
-    role: "First author"
-    paper: "https://arxiv.org/abs/2506.07077"
-    preview: "dual_priv"
-    lead: true
     is_preprint: true
 ---
 <section class="hero" aria-labelledby="name">
