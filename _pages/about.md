@@ -1,186 +1,290 @@
 ---
-title: ""
-excerpt: ""
-author_profile: true
+layout: profile
 permalink: /
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
+description: "Qianshan Wei's research at CASIA on multimodal large language models, AI agents, and trustworthy AI."
+updated: December 2026
+
+# Entries with figures use the illustrated layout. Set 'lead' for first or co-first authorship.
+papers:
+  - id: "thymev2"
+    venue: "ICLR 2027"
+    title: "ThymeV2: Unified Long-Horizon Visual Exploration across Images and Videos"
+    authors: "Qianshan Wei, Mingqi Gao, Xiangyu Zeng, Xueliang Yang, Jiaming Wang, Yaochen Wang, Wei Chen, Yi Yu, Qi Li, YiFan Zhang, Tieniu Tan"
+    role: "Co-first author"
+    figure: "assets/thymev2.png"
+    alt: "ThymeV2 results on six image perception benchmarks and average score by model size"
+    blurb: "The accepted image-only model revisits regions of interest and keeps useful observations in memory as it explores. Our forthcoming extension also covers video."
+    lead: true
+
+  - id: "opcr"
+    venue: "AAAI 2027"
+    title: "Learning to Resist Poisoned Memories: An Empirical Analysis"
+    authors: "Qianshan Wei, Zheming Zhang, Zechen Li, Jiaming Wang, Xueliang Yang, Chunzheng Zhu, Ziqi Zhou, Kai Ruan, Jiaming He, Hanwei Zhu, Qixin Zhang, Yi Yu, Qi Li"
+    role: "First author"
+    figure: "assets/opcr.png"
+    alt: "On-Policy Counterfactual Reflection training and how an agent handles a poisoned memory after training"
+    blurb: "Can an agent learn when to distrust its own memories? We train it to recognize misleading evidence, without adding an extra model call at inference."
+    lead: true
+
+  - id: "open-mmunlearning"
+    venue: "ICLR 2027"
+    title: "Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning"
+    authors: "Junkai Chen, Yuhao He, Qianshan Wei, Junxiang You, Jingwen Shao, Junkai Lin, Zhongkai Yue, Xiaotian Ye, Zhengbo Jiao, Jiali Cheng, Zhijie Deng, Kening Zheng, Ruiqi Liu, Hadi Amiri, Yi Yu, Zhenan Sun, Qi Li, Ka-Ho Chow, Sijia Liu, Liang Wang, Jiaqi Li, Shu Wu"
+    role: "Project lead & corresponding author"
+    paper: "https://arxiv.org/abs/2610.10358"
+    project: "https://open-mmunlearning.github.io/"
+    code: "https://github.com/JunkaiChen1/Open-MMunlearning"
+    figure: "assets/open-mmunlearning.png"
+    alt: "Open-MMUnlearning workflow from data preparation and model loading to unlearning and evaluation"
+    blurb: "We bring 12 unlearning methods and five benchmarks into one framework to test what models forget, what they retain, and whether forgotten knowledge can resurface."
+
+  - id: "amemguard"
+    venue: "ICML 2026"
+    title: "A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory"
+    authors: "Qianshan Wei, Tengchao Yang, Yaochen Wang, Xinfeng Li, Lijun Li, Zhenfei Yin, Yi Zhan, Thorsten Holz, Zhiqiang Lin, XiaoFeng Wang"
+    role: "First author"
+    paper: "https://arxiv.org/abs/2510.02373"
+    figure: "images/paper_previews/amemguard.png"
+    alt: "An overview of A-MemGuard and its defenses for agent memory"
+    code: "https://github.com/TangciuYueng/AMemGuard"
+    press: "https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ"
+    blurb: "A-MemGuard checks how retrieved memories influence an agent’s decisions and records lessons from suspicious experiences to help prevent future mistakes."
+    lead: true
+    cited: "qjMakFHDy7sC"
+
+  - id: "agentic-mme"
+    venue: "arXiv 2026"
+    title: "Agentic-MME: What Agentic Capability Really Brings to Multimodal Intelligence?"
+    authors: "Qianshan Wei, Yishan Yang, Siyi Wang, Jinglin Chen, Binyu Wang, Jiaming Wang, Shuang Chen, Zechen Li, Yang Shi, Yuqi Tang, Weining Wang, Yi Yu, Chaoyou Fu, Qi Li, Yi-Fan Zhang"
+    role: "First author"
+    paper: "https://arxiv.org/abs/2604.03016"
+    project: "https://agenticmme.github.io/"
+    lead: true
+    figure: "assets/agentic-mme.png"
+    alt: "Examples of visual exploration and web search in Agentic-MME tasks"
+    blurb: "We follow agents through 418 tasks, checking how they combine visual tools with web search at more than 2,000 intermediate steps."
+    code: "https://github.com/ChoS3nE11ven/Agentic-MME"
+    is_preprint: true
+
+  - id: "siu"
+    venue: "NeurIPS 2024"
+    title: "Single Image Unlearning: Efficient Machine Unlearning in Multimodal Large Language Models"
+    authors: "Jiaqi Li, Qianshan Wei, Chuanyi Zhang, Guilin Qi, Miaozeng Du, Yongrui Chen, Sheng Bi, Fan Liu"
+    role: "Co-first author"
+    paper: "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3e53d82a1113e3d240059a9195668edc-Abstract-Conference.html"
+    lead: true
+    figure: "images/paper_previews/nips2024.png"
+    alt: "Single Image Unlearning approach for removing a visual concept from a multimodal model"
+    blurb: "How much data does it take to forget a visual concept? We show how to remove a model’s recognition of a concept using a single image and a few fine-tuning steps."
+    cited: "Y0pCki6q_DkC"
+
+  - id: "onestreamer"
+    venue: "ICLR 2027"
+    title: "OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction"
+    authors: "Xiangyu Zeng, Yuandong Yang, Zhiqiu Zhang, Yuhan Zhu, Xinhao Li, Qingyi Si, Dingyu Yao, Changlian Ma, Haoran Chen, Xinyu Chen, Yansong Shi, Junhao Zhou, Yifei Li, Jun Zhang, Chuanyu Qin, Chenxu Yang, Xinlei Yu, Kun Ouyang, Yuchen Shao, Qianshan Wei, Changhai Zhou, Jun Gao, Jiaqi Wang, Limin Wang"
+    paper: "https://arxiv.org/abs/2610.01762"
+    project: "https://mcg-nju.github.io/OneStreamer/"
+
+  - id: "language2drive"
+    venue: "ICLR 2027"
+    title: "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?"
+    authors: "Zihan You, Zehua Fan, Wenqi Lyu, Aoqi Wang, Ni Wang, Yifei Yang, Linge Zhao, Huan Li, Sining Ang, Yuguang Yang, Jueyu Chen, Xiangyu Li, Qianshan Wei, Jieyuan Pei, Yuxin Wang, Zhiwen Chen, Jiaqi Li, Wenxuan Song, Yanyuan Qiao, Benjin Zhu, Haoang Li, Yan Wang"
+    paper: "https://arxiv.org/abs/2610.16634"
+
+  - id: "efficient-agents"
+    venue: "ACM CSUR 2026"
+    title: "Toward Efficient Agents: Memory, Tool Learning, and Planning"
+    authors: "Xiaofang Yang, Lijun Li, Heng Zhou, Tong Zhu, Xiaoye Qu, Yuchen Fan, Qianshan Wei, Rui Ye, Li Kang, Yiran Qin, Daizong Liu, Qi Li, Ning Ding, Siheng Chen, Jing Shao"
+    paper: "https://arxiv.org/abs/2601.14192"
+    project: "https://efficient-agents.github.io/"
+    preview: "efficient_agents"
+
+  - id: "cluetracer"
+    venue: "EMNLP 2026"
+    title: "ClueTracer: Question-to-Vision Clue Tracing for Training-Free Hallucination Suppression in Multimodal Reasoning"
+    authors: "Gongli Xi, Kun Wang, Zeming Gao, Huahui Yi, Haolang Lu, Qianshan Wei, Ye Tian, Wendong Wang"
+    paper: "https://aclanthology.org/2026.emnlp-main.1556/"
+    distinction: "Oral"
+
+  - id: "viewsafe"
+    venue: "MMAsia 2026"
+    title: "ViewSafe: Benchmarking Viewpoint-Robust Safety Reasoning in Multimodal Models"
+    authors: "Zechen Li, Qianshan Wei, Qixin Zhang"
+    paper: "https://doi.org/10.1145/3862739.3863371"
+
+  - id: "spike"
+    venue: "ICLR 2026"
+    title: "Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks"
+    authors: "Yi Yu, Qixin Zhang, Shuhan Ye, Xun Lin, Qianshan Wei, Kun Wang, Wenhan Yang, Dacheng Tao, Xudong Jiang"
+    paper: "https://arxiv.org/abs/2602.03284"
+    preview: "iclr2026"
+
+  - id: "scu"
+    venue: "AAAI 2026"
+    title: "Forget What Has Seen: Selective Concept Unlearning in Segmentation Foundation Models"
+    authors: "Miaozeng Du, Jiaqi Li, Sirui Pan, Yi Zhan, Guilin Qi, Yuxin Zhang, Rihui Jin, Yinjia Shu, Qianshan Wei"
+    paper: "https://doi.org/10.1609/aaai.v40i25.39233"
+    preview: "aaai2026"
+
+  - id: "motionlib"
+    venue: "ICML 2025"
+    title: "Scaling Large Motion Models with Million-Level Human Motions"
+    authors: "Ye Wang, Sipeng Zheng, Bin Cao, Qianshan Wei, Weishuai Zeng, Qin Jin, Zongqing Lu"
+    paper: "https://proceedings.mlr.press/v267/wang25fb.html"
+    project: "https://beingbeyond.github.io/Being-M0/"
+    press: "https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug"
+    preview: "icml2025"
+
+  - id: "motionctrl"
+    venue: "ICCV 2025"
+    title: "MotionCtrl: A Real-time Controllable Vision-Language-Motion Model"
+    authors: "Bin Cao, Sipeng Zheng, Ye Wang, Lujie Xia, Qianshan Wei, Qin Jin, Jing Liu, Zongqing Lu"
+    paper: "https://openaccess.thecvf.com/content/ICCV2025/html/Cao_MotionCtrl_A_Real-time_Controllable_Vision-Language-Motion_Model_ICCV_2025_paper.html"
+    project: "https://beingbeyond.github.io/Being-M0.5/"
+    preprint: "https://arxiv.org/abs/2508.07863"
+    preview: "iccv2025"
+
+  - id: "fttp"
+    venue: "ACL Findings 2025"
+    title: "Forget the Token and Pixel: Rethinking Gradient Ascent for Concept Unlearning in Multimodal Generative Models"
+    authors: "Jiaqi Li, Chuanyi Zhang, Miaozeng Du, Hui Zhang, Yongrui Chen, Qianshan Wei, Junfeng Fang, Ruipeng Wang, Sheng Bi, Guilin Qi"
+    paper: "https://aclanthology.org/2025.findings-acl.630/"
+    preview: "acl2025"
+
+  - id: "space"
+    venue: "arXiv 2026"
+    title: "SPACE: Source-free Proxy Anchor Concept Erasure for MLLMs"
+    authors: "Zhijing Zhang, Jiaqi Ding, Qianshan Wei, Nan Zhou, Jiaqi Li, Yongliang Wu, Tongxin Zhu, Xiaolin Fang"
+    role: "Co-first author"
+    paper: "https://arxiv.org/abs/2606.09868"
+    lead: true
+    is_preprint: true
+
+  - id: "reframe"
+    venue: "arXiv 2026"
+    title: "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning"
+    authors: "Haozhi Yuan, Handong Li, Yifan Zhang, Qianshan Wei"
+    paper: "https://arxiv.org/abs/2611.12886"
+    is_preprint: true
+
+  - id: "searcheyes"
+    venue: "arXiv 2026"
+    title: "SearchEyes: Towards Frontier Multimodal Deep Search Intelligence via Search World Simulation"
+    authors: "Zhengbo Jiao, Yiming Cheng, Yilei Jiang, Kaituo Feng, Rui Huang, Tianyi Jiang, Juanxi Tian, Jiapeng Li, Qunzhong Wang, Tailai Chen, Qianshan Wei, Chuan Xiao, Shanyu Rong, Yangfu Li, Yanhan Zhou, Yunpu Ma, Yifan Zhang, Xiangyu Yue"
+    paper: "https://arxiv.org/abs/2607.05943"
+    code: "https://github.com/Frostlinx/SearchEyes"
+    is_preprint: true
+
+  - id: "doomed"
+    venue: "arXiv 2026"
+    title: "Doomed from the Start: Early Abort of LLM Agent Episodes via a Recall-Controlled Probe Cascade"
+    authors: "Kai Ruan, Zihe Huang, Ziqi Zhou, Qianshan Wei, Jinghao Lin, Xuan Wang, Hao Sun"
+    paper: "https://arxiv.org/abs/2607.06503"
+    is_preprint: true
+
+  - id: "backdoors"
+    venue: "arXiv 2026"
+    title: "As Student Rollouts Continue, Visual Backdoors Keep Growing"
+    authors: "Zane Fu, Yanzhao Zheng, Jinze Liu, Ziting Qin, Qianshan Wei, Jihuai Zhu, Yipeng Yu, Baohua Dong, Hangcheng Zhu, Ruohui Huang"
+    paper: "https://arxiv.org/abs/2611.22446"
+    is_preprint: true
+
+  - id: "distillation"
+    venue: "arXiv 2026"
+    title: "On-policy distillation as a Backdoor Propagation Channel"
+    authors: "Zane Fu, Yanzhao Zheng, Ziting Qin, Qianshan Wei, Yi Yu, Gongli Xi, Jihuai Zhu, Baohua Dong, Hangcheng Zhu, Ruohui Huang, Gang Yu"
+    paper: "https://arxiv.org/abs/2611.19207"
+    is_preprint: true
+
+  - id: "long-horizon"
+    venue: "arXiv 2026"
+    title: "Long-Horizon RL Needs Muon"
+    authors: "Kai Ruan, Jinghao Lin, Tao Chen, Ziqi Zhou, Qianshan Wei, Zihe Huang"
+    paper: "https://arxiv.org/abs/2610.20256"
+    is_preprint: true
+
+  - id: "spo"
+    venue: "arXiv 2026"
+    title: "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL"
+    authors: "Kai Ruan, Jinghao Lin, Qianshan Wei, Ziqi Zhou, Zihe Huang"
+    paper: "https://arxiv.org/abs/2608.24870"
+    is_preprint: true
+
+  - id: "muon"
+    venue: "arXiv 2026"
+    title: "When Does Muon Help Agentic Reinforcement Learning?"
+    authors: "Kai Ruan, Jinghao Lin, Zihe Huang, Ziqi Zhou, Qianshan Wei, Xuan Wang, Hao Sun"
+    paper: "https://arxiv.org/abs/2607.16169"
+    code: "https://github.com/x66ccff/verl-muon"
+    is_preprint: true
+
+  - id: "clinical"
+    venue: "arXiv 2026"
+    title: "The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy"
+    authors: "Chunzheng Zhu, Lei Tian, Bohan Tan, Ziqi Zhou, Yuxuan Sun, Yijun Wang, Chengchao Lv, Yilin Wen, Yijun He, Jinghao Lin, Yihang Chen, Chee Wei Tan, Qianshan Wei, Lei Zhao, Bin Pu, Kenli Li, Yuan Xue, Jianxin Lin"
+    paper: "https://arxiv.org/abs/2607.11175"
+    code: "https://github.com/zhcz328/Awesome-Medical-Agents"
+    is_preprint: true
+
+  - id: "dual-priv"
+    venue: "arXiv 2025"
+    title: "Dual-Priv Pruning: Efficient Differential Private Fine-Tuning in Multimodal Large Language Models"
+    authors: "Qianshan Wei, Jiaqi Li, Zihan You, Yi Zhan, Kecen Li, Jialin Wu, Xinfeng Li, Hengjun Liu, Yi Yu, Bin Cao, Yiwen Xu, Yang Liu, Guilin Qi"
+    role: "Co-first author"
+    paper: "https://arxiv.org/abs/2506.07077"
+    preview: "dual_priv"
+    lead: true
+    is_preprint: true
 ---
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
-<span class='anchor' id='about-me'></span>
-
-I am a senior undergraduate student in Computer Science and Engineering at **Southeast University (SEU)**. In 2026, I will join the **Institute of Automation, Chinese Academy of Sciences (CASIA)** as a Ph.D. student, under the supervision of **Prof. [Tieniu Tan](https://people.ucas.ac.cn/~tantieniu)**.
-
-My primary research focus spans **Multimodal Large Language Models (MLLMs)**, **Agentic AI**, and **Trustworthy AI**. I have published several papers at top-tier AI conferences such as NeurIPS, ICLR, ICML, ICCV, and ACL.
-
-**I am always open to and excited about various types of research collaborations!** Whether you are interested in discussing MLLMs, exploring new paradigms for AI agents, or working on trustworthy AI, please feel free to reach out.
-
-📧 **Email:** [qianshanwei7@gmail.com](mailto:qianshanwei7@gmail.com)  
-
-<span class='anchor' id='-news'></span>
-
-# 📢 News
-- *2026.05*: 🏆 "**A-MemGuard: A proactive defense framework for llm-based agent memory**" accepted by **ICML 2026**. See you in Seoul, Korea! **[Media Report (新智元)](https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ)**
-- *2026.03*: 🏆 Our paper "**Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks**" accepted by **ICLR 2026**!
-- *2026.03*: 🏆 Our work on **Selective Concept Unlearning (SCU)** for segmentation foundation models accepted by **AAAI 2026**.
-- *2026.01*: Our survey/paper "**Toward Efficient Agents**" is out on arXiv.
-- *2025.07*: 🏆 "**Forget the Token and Pixel: Rethinking Gradient Ascent for Concept Unlearning**" accepted by **ACL 2025**.
-- *2025.05*: 🏆 "**Scaling large motion models with million-level human motions**" accepted by **ICML 2025**, with media coverage by **[量子位 (QbitAI)](https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug)**.
-- *2025.01*: 🏆 "**MotionCtrl: A Real-time Controllable Vision-Language-Motion Model**" accepted by **ICCV 2025**.
-- *2024.10*: 🏆 "**Single image unlearning: Efficient machine unlearning in MLLMs**" accepted by **NeurIPS 2024**.
-
-<span class='anchor' id='-publications'></span>
-
-# 📚 Selected Publications
-(*: Equal contribution)
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICLR 2026</div>
-      <img src='images/paper_previews/iclr2026.png' alt="sym">
+<section class="hero" aria-labelledby="name">
+  <div class="bio">
+    <h1 id="name">Qianshan Wei</h1>
+    <p>I’m a Ph.D. student at the <strong>Institute of Automation, Chinese Academy of Sciences</strong> (CASIA), advised by Prof. <a href="https://people.ucas.ac.cn/~tantieniu">Tieniu Tan</a>. I received my B.Eng. from Southeast University.</p>
+    <p>I study <strong>multimodal AI</strong> and <strong>trustworthy agents</strong>. I’m especially interested in how models explore images and videos, decide which memories to trust, and learn to forget.</p>
+    <div class="contact">
+      <a href="mailto:{{ site.author.email }}"><svg><use href="#mail"/></svg>{{ site.author.email }}</a>
+      <a href="{{ site.author.googlescholar }}"><svg><use href="#cap"/></svg>Scholar</a>
+      <a href="https://github.com/qianshanwei"><svg><use href="#github"/></svg>GitHub</a>
     </div>
   </div>
-  <div class='paper-box-text' markdown="1">
-**Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks** 
-  <br>Yi Yu, Q Zhang, S Ye, X Lin, **Qianshan Wei**, K Wang, W Yang, D Tao, X Jiang<br> 
-*International Conference on Learning Representations (ICLR), 2026*
-  </div>
-</div>
+  <div class="landscape" aria-hidden="true"></div>
+</section>
 
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">AAAI 2026</div>
-      <img src='images/paper_previews/aaai2026.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Forget What Has Seen: Selective Concept Unlearning in Segmentation Foundation Models**<br>
-*Miaozeng Du, Jiaqi Li, Sirui Pan, Yi Zhan, Guilin Qi, Yuxin Zhang, Rihui Jin, Yinjia Shu, **Qianshan Wei***<br>
-*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2026*
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICML 2026</div>
-      <img src='images/paper_previews/amemguard.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**A-MemGuard: A proactive defense framework for llm-based agent memory**
-  <br> **Qianshan Wei**, T Yang, Y Wang, X Li, L Li, Z Yin, Y Zhan, T Holz, Zhiqiang Lin, XiaoFeng Wang <br>
-*International Conference on Machine Learning (ICML), 2026* **[Media Report (新智元)](https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ)**
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICML 2025</div>
-      <img src='images/paper_previews/icml2025.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Scaling large motion models with million-level human motions** 
-   <br>Y Wang, S Zheng, B Cao, **Qianshan Wei**, W Zeng, Q Jin, Z Lu<br>  
-*International Conference on Machine Learning (ICML), 2025* **[Media Report (量子位)](https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug)**
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICCV 2025</div>
-      <img src='images/paper_previews/iccv2025.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**MotionCtrl: A Real-time Controllable Vision-Language-Motion Model** 
-  <br>B Cao, S Zheng, Y Wang, L Xia, **Qianshan Wei**, Q Jin, J Liu, Z Lu<br>  
-*International Conference on Computer Vision (ICCV), 2025*
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ACL 2025</div>
-      <img src='images/paper_previews/acl2025.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Forget the Token and Pixel: Rethinking Gradient Ascent for Concept Unlearning in Multimodal Generative Models** 
-    <br>J Li, C Zhang, M Du, H Zhang, Y Chen, **Qianshan Wei**, J Fang, R Wang, S Bi, G Qi<br>  
-*Findings of the Association for Computational Linguistics (ACL), 2025*
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">NeurIPS 2024</div>
-      <img src='images/paper_previews/nips2024.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Single image unlearning: Efficient machine unlearning in multimodal large language models** 
-    <br>Jiaqi Li\*, **Qianshan Wei\***, C Zhang, G Qi, M Du, Y Chen, S Bi, F Liu<br>  
-*Advances in Neural Information Processing Systems (NeurIPS) 37, 2024*
-  </div>
-</div>
-
-<span class='anchor' id='-recent-work'></span>
-
-# 📚 Recent Work & Preprints
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">arXiv 2025</div>
-      <img src='images/paper_previews/dual_priv.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Dual-Priv Pruning: Efficient Differential Private Fine-Tuning in Multimodal Large Language Models** **Qianshan Wei**,
-    <br>Jiaqi Li, Zihan You, Yi Zhan, Kecen Li, Jialin Wu, Xinfeng Li, Hengjun Liu, Yi Yu, Bin Cao, Y Xu, Y Liu, Guilin Qi.<br>  
-*arXiv preprint, 2025* > 💡 *Note: This work received **all positive reviews (5, 4, 4, 4)** from **NeurIPS 2025** Main Track reviewers and another strong but unsuccessful round at **ICML 2026** with scores **5, 4, 4, 4**. We are still looking for the right home for this contribution.*
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">arXiv 2026</div>
-      <img src='images/paper_previews/efficient_agents.png' alt="sym">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1">
-**Toward Efficient Agents: Memory, Tool learning, and Planning** 
-   <br> X Yang, L Li, H Zhou, T Zhu, X Qu, Y Fan, **Qianshan Wei**, R Ye, L Kang, Y Qin, et al. <br> 
-*arXiv preprint, 2026*
-  </div>
-</div>
-
-- **Being-m0.5: A real-time controllable vision-language-motion model**,
--  B Cao, **Qianshan Wei** et al., *arXiv 2025*.
-
-<span class='anchor' id='-professional-service'></span>
-
-# 📝 Professional Service
-- **Reviewer:** CVPR, ICML, NeurIPS
-
-<span class='anchor' id='-educations'></span>
-
-# 🎓 Educations
-- **Ph.D. in Pattern Recognition and Intelligent Systems** (Incoming), Institute of Automation, Chinese Academy of Sciences (CASIA), 2026–Present
-- **B.Eng. in Computer Science and Engineering**, Southeast University (SEU), 2022–2026
+<section class="news section" id="-news" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  <ol class="timeline">
+    <li>
+      <time datetime="2026-12-17">Dec 17, 2026</time>
+      <div>
+        <p>Four of our papers were accepted at <strong>ICLR 2027</strong>, including <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>.</p>
+        <p><a href="#thymev2">ThymeV2</a> took us from March through December 2026. We feel fortunate that the image-only version was accepted, and we’ll share the full image and video version with the community.</p>
+        <p>I led and organized <a href="#open-mmunlearning">Open-MMUnlearning</a>. My <a href="#siu">first paper</a> was on multimodal unlearning, and I’m grateful to the community that helped me get started.</p>
+      </div>
+    </li>
+    <li>
+      <time datetime="2026-12-01">Dec 1, 2026</time>
+      <p>My first-author paper <a href="#opcr">Learning to Resist Poisoned Memories</a> was accepted at <strong>AAAI 2027</strong>.</p>
+    </li>
+    <li>
+      <time datetime="2026-11-22">Nov 22, 2026</time>
+      <p><a href="#amemguard">A-MemGuard</a> passed <strong>100 citations</strong> within a year. It’s my first paper as first-listed author to reach this milestone. Thank you to everyone who read, cited, or built on our work.</p>
+    </li>
+  </ol>
+  <details class="archive">
+    <summary>Earlier news <svg><use href="#down"/></svg></summary>
+    <ol class="timeline">
+      <li><time datetime="2026-10">Oct 2026</time><p>We released <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>, on streaming video and instruction following in autonomous driving.</p></li>
+      <li><time datetime="2026-05">May 2026</time><p><a href="#amemguard">A-MemGuard</a> was accepted at ICML 2026 and featured in <a href="https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ">新智元</a>.</p></li>
+      <li><time datetime="2026-04">Apr 2026</time><p>We introduced <a href="#agentic-mme">Agentic-MME</a>, a benchmark that checks how agents use visual tools and web search across 418 tasks.</p></li>
+      <li><time datetime="2026-03">Mar 2026</time><p><a href="#spike">Time Is All It Takes</a> was accepted at ICLR 2026 and <a href="#scu">Forget What Has Seen</a> at AAAI 2026.</p></li>
+      <li><time datetime="2026-01">Jan 2026</time><p>Our survey <a href="#efficient-agents">Toward Efficient Agents</a> is on arXiv.</p></li>
+      <li><time datetime="2025-07">Jul 2025</time><p><a href="#fttp">Forget the Token and Pixel</a> was accepted to Findings of ACL 2025.</p></li>
+      <li><time datetime="2025-05">May 2025</time><p>Our <a href="#motionlib">motion scaling paper</a> was accepted at ICML 2025 and featured in <a href="https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug">量子位</a>.</p></li>
+      <li><time datetime="2025-01">Jan 2025</time><p><a href="#motionctrl">MotionCtrl</a> was accepted at ICCV 2025.</p></li>
+      <li><time datetime="2024-10">Oct 2024</time><p>My first paper, <a href="#siu">Single Image Unlearning</a>, was accepted at NeurIPS 2024.</p></li>
+    </ol>
+  </details>
+</section>
