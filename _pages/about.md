@@ -6,14 +6,15 @@ redirect_from:
   - /about.html
 description: "Qianshan Wei's research at CASIA on multimodal large language models, AI agents, and trustworthy AI."
 updated: December 2026
+reviewing: "CVPR, ICCV, ECCV, ICML, NeurIPS, ICLR, AAAI, ACL, EMNLP"
 
-# Entries with figures use the illustrated layout. Set 'lead' for first or co-first authorship.
+# Entries with figures use the illustrated layout. Use lead and last_author for the authorship filters.
 papers:
   - id: "thymev2"
     venue: "ICLR 2027"
     title: "ThymeV2: Unified Long-Horizon Visual Exploration across Images and Videos"
     authors: "Qianshan Wei, Mingqi Gao, Xiangyu Zeng, Xueliang Yang, Jiaming Wang, Yaochen Wang, Wei Chen, Yi Yu, Qi Li, YiFan Zhang, Tieniu Tan"
-    role: "Co-first author"
+    role: "First author"
     figure: "assets/thymev2.png"
     alt: "ThymeV2 results on six image perception benchmarks and average score by model size"
     blurb: "The accepted image-only model revisits regions of interest and keeps useful observations in memory as it explores. Our forthcoming extension also covers video."
@@ -36,7 +37,6 @@ papers:
     role: "Project lead & corresponding author"
     paper: "https://arxiv.org/abs/2610.10358"
     project: "https://open-mmunlearning.github.io/"
-    code: "https://github.com/JunkaiChen1/Open-MMunlearning"
     figure: "assets/open-mmunlearning.png"
     alt: "Open-MMUnlearning workflow from data preparation and model loading to unlearning and evaluation"
     blurb: "We bring 12 unlearning methods and five benchmarks into one framework to test what models forget, what they retain, and whether forgotten knowledge can resurface."
@@ -49,7 +49,6 @@ papers:
     paper: "https://arxiv.org/abs/2510.02373"
     figure: "images/paper_previews/amemguard.png"
     alt: "An overview of A-MemGuard and its defenses for agent memory"
-    code: "https://github.com/TangciuYueng/AMemGuard"
     press: "https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ"
     blurb: "A-MemGuard checks how retrieved memories influence an agent’s decisions and records lessons from suspicious experiences to help prevent future mistakes."
     lead: true
@@ -66,7 +65,6 @@ papers:
     figure: "assets/agentic-mme.png"
     alt: "Examples of visual exploration and web search in Agentic-MME tasks"
     blurb: "We follow agents through 418 tasks, checking how they combine visual tools with web search at more than 2,000 intermediate steps."
-    code: "https://github.com/ChoS3nE11ven/Agentic-MME"
     is_preprint: true
 
   - id: "siu"
@@ -125,6 +123,8 @@ papers:
   - id: "scu"
     venue: "AAAI 2026"
     title: "Forget What Has Seen: Selective Concept Unlearning in Segmentation Foundation Models"
+    role: "Last author"
+    last_author: true
     authors: "Miaozeng Du, Jiaqi Li, Sirui Pan, Yi Zhan, Guilin Qi, Yuxin Zhang, Rihui Jin, Yinjia Shu, Qianshan Wei"
     paper: "https://doi.org/10.1609/aaai.v40i25.39233"
     preview: "aaai2026"
@@ -148,7 +148,7 @@ papers:
     preview: "iccv2025"
 
   - id: "fttp"
-    venue: "ACL Findings 2025"
+    venue: "ACL 2025"
     title: "Forget the Token and Pixel: Rethinking Gradient Ascent for Concept Unlearning in Multimodal Generative Models"
     authors: "Jiaqi Li, Chuanyi Zhang, Miaozeng Du, Hui Zhang, Yongrui Chen, Qianshan Wei, Junfeng Fang, Ruipeng Wang, Sheng Bi, Guilin Qi"
     paper: "https://aclanthology.org/2025.findings-acl.630/"
@@ -166,6 +166,8 @@ papers:
   - id: "reframe"
     venue: "arXiv 2026"
     title: "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning"
+    role: "Last author"
+    last_author: true
     authors: "Haozhi Yuan, Handong Li, Yifan Zhang, Qianshan Wei"
     paper: "https://arxiv.org/abs/2611.12886"
     is_preprint: true
@@ -175,7 +177,6 @@ papers:
     title: "SearchEyes: Towards Frontier Multimodal Deep Search Intelligence via Search World Simulation"
     authors: "Zhengbo Jiao, Yiming Cheng, Yilei Jiang, Kaituo Feng, Rui Huang, Tianyi Jiang, Juanxi Tian, Jiapeng Li, Qunzhong Wang, Tailai Chen, Qianshan Wei, Chuan Xiao, Shanyu Rong, Yangfu Li, Yanhan Zhou, Yunpu Ma, Yifan Zhang, Xiangyu Yue"
     paper: "https://arxiv.org/abs/2607.05943"
-    code: "https://github.com/Frostlinx/SearchEyes"
     is_preprint: true
 
   - id: "doomed"
@@ -218,7 +219,6 @@ papers:
     title: "When Does Muon Help Agentic Reinforcement Learning?"
     authors: "Kai Ruan, Jinghao Lin, Zihe Huang, Ziqi Zhou, Qianshan Wei, Xuan Wang, Hao Sun"
     paper: "https://arxiv.org/abs/2607.16169"
-    code: "https://github.com/x66ccff/verl-muon"
     is_preprint: true
 
   - id: "clinical"
@@ -226,14 +226,13 @@ papers:
     title: "The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy"
     authors: "Chunzheng Zhu, Lei Tian, Bohan Tan, Ziqi Zhou, Yuxuan Sun, Yijun Wang, Chengchao Lv, Yilin Wen, Yijun He, Jinghao Lin, Yihang Chen, Chee Wei Tan, Qianshan Wei, Lei Zhao, Bin Pu, Kenli Li, Yuan Xue, Jianxin Lin"
     paper: "https://arxiv.org/abs/2607.11175"
-    code: "https://github.com/zhcz328/Awesome-Medical-Agents"
     is_preprint: true
 
   - id: "dual-priv"
     venue: "arXiv 2025"
     title: "Dual-Priv Pruning: Efficient Differential Private Fine-Tuning in Multimodal Large Language Models"
     authors: "Qianshan Wei, Jiaqi Li, Zihan You, Yi Zhan, Kecen Li, Jialin Wu, Xinfeng Li, Hengjun Liu, Yi Yu, Bin Cao, Yiwen Xu, Yang Liu, Guilin Qi"
-    role: "Co-first author"
+    role: "First author"
     paper: "https://arxiv.org/abs/2506.07077"
     preview: "dual_priv"
     lead: true
@@ -241,50 +240,50 @@ papers:
 ---
 <section class="hero" aria-labelledby="name">
   <div class="bio">
-    <h1 id="name">Qianshan Wei</h1>
-    <p>I’m a Ph.D. student at the <strong>Institute of Automation, Chinese Academy of Sciences</strong> (CASIA), advised by Prof. <a href="https://people.ucas.ac.cn/~tantieniu">Tieniu Tan</a>. I received my B.Eng. from Southeast University.</p>
-    <p>I study <strong>multimodal AI</strong> and <strong>trustworthy agents</strong>. I’m especially interested in how models explore images and videos, decide which memories to trust, and learn to forget.</p>
+    <h1 id="name">Hi, I’m <span>Qianshan Wei</span>!</h1>
+    <p>I’m a Ph.D. student at the <strong>Institute of Automation, Chinese Academy of Sciences (CASIA)</strong>, advised by Prof. <a href="https://people.ucas.ac.cn/~tantieniu">Tieniu Tan</a>. I earned my B.Eng. in Computer Science and Engineering at <strong>Southeast University</strong>.</p>
+    <p>I work on <strong>multimodal LLMs</strong>, <strong>agentic AI</strong>, and <strong>trustworthy AI</strong>. I started by studying how models forget. Now I’m also exploring how agents decide what to remember and where to look next in an image or video.</p>
+    <p class="invite">I’m always happy to discuss research and new collaborations!</p>
     <div class="contact">
-      <a href="mailto:{{ site.author.email }}"><svg><use href="#mail"/></svg>{{ site.author.email }}</a>
-      <a href="{{ site.author.googlescholar }}"><svg><use href="#cap"/></svg>Scholar</a>
-      <a href="https://github.com/qianshanwei"><svg><use href="#github"/></svg>GitHub</a>
+      <a href="mailto:{{ site.author.email }}" title="Get in touch"><svg><use href="#mail"/></svg><span class="email">{{ site.author.email }}</span><span class="mobile-contact">Get in touch</span></a>
+      <a href="{{ site.author.googlescholar }}"><svg><use href="#cap"/></svg>Google Scholar</a>
     </div>
   </div>
-  <div class="landscape" aria-hidden="true"></div>
+  <img class="mascot" src="/assets/taoist.jpg" width="1402" height="1122" fetchpriority="high" alt="A little Taoist in blue robes reads on a cloud beside a flying crane.">
 </section>
 
 <section class="news section" id="-news" aria-labelledby="news-title">
   <h2 id="news-title">News</h2>
   <ol class="timeline">
     <li>
-      <time datetime="2026-12-17">Dec 17, 2026</time>
+      <time datetime="2026-12-17">Dec 17, 2026</time><span class="event" aria-hidden="true">🏆</span>
       <div>
-        <p>Four of our papers were accepted at <strong>ICLR 2027</strong>, including <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>.</p>
-        <p><a href="#thymev2">ThymeV2</a> took us from March through December 2026. We feel fortunate that the image-only version was accepted, and we’ll share the full image and video version with the community.</p>
-        <p>I led and organized <a href="#open-mmunlearning">Open-MMUnlearning</a>. My <a href="#siu">first paper</a> was on multimodal unlearning, and I’m grateful to the community that helped me get started.</p>
+        <p><strong>Five of our papers were accepted at ICLR 2027!</strong> They include <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>.</p>
+        <p><a href="#thymev2">ThymeV2</a> kept us busy from March through December 2026. We feel lucky that the image-only version was accepted. We’ll share the full version for both images and videos with the community.</p>
+        <p>Organizing <a href="#open-mmunlearning">Open-MMUnlearning</a> as project lead brought me back to the topic of my <a href="#siu">first paper</a>. I’m grateful to the multimodal unlearning community for helping me get started.</p>
       </div>
     </li>
     <li>
-      <time datetime="2026-12-01">Dec 1, 2026</time>
-      <p>My first-author paper <a href="#opcr">Learning to Resist Poisoned Memories</a> was accepted at <strong>AAAI 2027</strong>.</p>
+      <time datetime="2026-12-01">Dec 1, 2026</time><span class="event" aria-hidden="true">🏆</span>
+      <p>My first-author paper <a href="#opcr">Learning to Resist Poisoned Memories</a> was accepted at <strong>AAAI 2027</strong>!</p>
     </li>
     <li>
-      <time datetime="2026-11-22">Nov 22, 2026</time>
-      <p><a href="#amemguard">A-MemGuard</a> passed <strong>100 citations</strong> within a year. It’s my first paper as first-listed author to reach this milestone. Thank you to everyone who read, cited, or built on our work.</p>
+      <time datetime="2026-11-22">Nov 22, 2026</time><span class="event" aria-hidden="true">🎉</span>
+      <p><a href="#amemguard">A-MemGuard</a> passed <strong>100 citations</strong> within a year. This is my first paper to reach that milestone as the first-listed author. Thank you to everyone who read, cited, or built on our work.</p>
     </li>
   </ol>
   <details class="archive">
     <summary>Earlier news <svg><use href="#down"/></svg></summary>
     <ol class="timeline">
-      <li><time datetime="2026-10">Oct 2026</time><p>We released <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>, on streaming video and instruction following in autonomous driving.</p></li>
-      <li><time datetime="2026-05">May 2026</time><p><a href="#amemguard">A-MemGuard</a> was accepted at ICML 2026 and featured in <a href="https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ">新智元</a>.</p></li>
-      <li><time datetime="2026-04">Apr 2026</time><p>We introduced <a href="#agentic-mme">Agentic-MME</a>, a benchmark that checks how agents use visual tools and web search across 418 tasks.</p></li>
-      <li><time datetime="2026-03">Mar 2026</time><p><a href="#spike">Time Is All It Takes</a> was accepted at ICLR 2026 and <a href="#scu">Forget What Has Seen</a> at AAAI 2026.</p></li>
-      <li><time datetime="2026-01">Jan 2026</time><p>Our survey <a href="#efficient-agents">Toward Efficient Agents</a> is on arXiv.</p></li>
-      <li><time datetime="2025-07">Jul 2025</time><p><a href="#fttp">Forget the Token and Pixel</a> was accepted to Findings of ACL 2025.</p></li>
-      <li><time datetime="2025-05">May 2025</time><p>Our <a href="#motionlib">motion scaling paper</a> was accepted at ICML 2025 and featured in <a href="https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug">量子位</a>.</p></li>
-      <li><time datetime="2025-01">Jan 2025</time><p><a href="#motionctrl">MotionCtrl</a> was accepted at ICCV 2025.</p></li>
-      <li><time datetime="2024-10">Oct 2024</time><p>My first paper, <a href="#siu">Single Image Unlearning</a>, was accepted at NeurIPS 2024.</p></li>
+      <li><time datetime="2026-10">Oct 2026</time><span class="event" aria-hidden="true">🚀</span><p>We released <a href="#onestreamer">OneStreamer</a> and <a href="#language2drive">Language2Drive</a>, on streaming video and instruction following in autonomous driving.</p></li>
+      <li><time datetime="2026-05">May 2026</time><span class="event" aria-hidden="true">🏆</span><p><a href="#amemguard">A-MemGuard</a> was accepted at ICML 2026 and featured in <a href="https://mp.weixin.qq.com/s/ZRLnTkTDYXpQktwUkD92EQ">新智元</a>.</p></li>
+      <li><time datetime="2026-04">Apr 2026</time><span class="event" aria-hidden="true">🚀</span><p>We introduced <a href="#agentic-mme">Agentic-MME</a>, a benchmark that checks how agents use visual tools and web search across 418 tasks.</p></li>
+      <li><time datetime="2026-03">Mar 2026</time><span class="event" aria-hidden="true">🏆</span><p><a href="#spike">Time Is All It Takes</a> was accepted at ICLR 2026 and <a href="#scu">Forget What Has Seen</a> at AAAI 2026.</p></li>
+      <li><time datetime="2026-01">Jan 2026</time><span class="event" aria-hidden="true">📖</span><p>Our survey <a href="#efficient-agents">Toward Efficient Agents</a> is on arXiv.</p></li>
+      <li><time datetime="2025-07">Jul 2025</time><span class="event" aria-hidden="true">🏆</span><p><a href="#fttp">Forget the Token and Pixel</a> was accepted at ACL 2025.</p></li>
+      <li><time datetime="2025-05">May 2025</time><span class="event" aria-hidden="true">🏆</span><p>Our <a href="#motionlib">motion scaling paper</a> was accepted at ICML 2025 and featured in <a href="https://mp.weixin.qq.com/s/UpbqK__jwXdAptP-eE2Uug">量子位</a>.</p></li>
+      <li><time datetime="2025-01">Jan 2025</time><span class="event" aria-hidden="true">🏆</span><p><a href="#motionctrl">MotionCtrl</a> was accepted at ICCV 2025.</p></li>
+      <li><time datetime="2024-10">Oct 2024</time><span class="event" aria-hidden="true">🏆</span><p>My first paper, <a href="#siu">Single Image Unlearning</a>, was accepted at NeurIPS 2024.</p></li>
     </ol>
   </details>
 </section>
